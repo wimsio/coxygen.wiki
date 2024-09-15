@@ -143,7 +143,113 @@ git clone git@github.com:yourusername/yourrepository.git
 # HTTPS Authentication
 git clone https://github.com/yourusername/yourrepository.git
 ```
+Here are the steps to install Git on Windows, Linux, and Mac OS:
 
+---
+
+### **1. Installing Git on Windows:**
+
+#### Method 1: Git for Windows Installer
+
+1. **Download Git:**
+   - Visit [Git for Windows](https://gitforwindows.org/) and download the installer.
+
+2. **Run the Installer:**
+   - Once downloaded, run the `.exe` file.
+   - Follow the instructions in the setup wizard.
+   - Choose your preferred options for the following (default options work well):
+     - Adjusting the path environment.
+     - Choosing a default text editor.
+     - Configuring the line ending conversions.
+     - Other additional components and Git behavior.
+
+3. **Complete Installation:**
+   - Once the installation is done, click "Finish."
+
+4. **Verify the Installation:**
+   - Open `Git Bash` (installed with Git).
+   - Run the command to check the version:  
+     ```bash
+     git --version
+     ```
+   - If you see a version number, Git is successfully installed.
+
+---
+
+### **2. Installing Git on Linux:**
+
+#### Method 1: Using the package manager
+
+1. **Update the system package index:**
+   - For Debian/Ubuntu-based systems:
+     ```bash
+     sudo apt update
+     ```
+   - For Red Hat/Fedora-based systems:
+     ```bash
+     sudo dnf update
+     ```
+
+2. **Install Git:**
+   - For Debian/Ubuntu-based systems:
+     ```bash
+     sudo apt install git
+     ```
+   - For Red Hat/Fedora-based systems:
+     ```bash
+     sudo dnf install git
+     ```
+   - For Arch-based systems:
+     ```bash
+     sudo pacman -S git
+     ```
+
+3. **Verify the Installation:**
+   - Run the following command to check the Git version:
+     ```bash
+     git --version
+     ```
+
+---
+
+### **3. Installing Git on Mac OS:**
+
+#### Method 1: Using Homebrew (Recommended)
+
+1. **Install Homebrew (if you don't have it):**
+   - Open the Terminal and paste the following command:
+     ```bash
+     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+     ```
+
+2. **Install Git:**
+   - After Homebrew is installed, run the following command to install Git:
+     ```bash
+     brew install git
+     ```
+
+3. **Verify the Installation:**
+   - Check the Git version with:
+     ```bash
+     git --version
+     ```
+
+#### Method 2: Git via Xcode (Another Option)
+
+1. **Install Git with Xcode Command Line Tools:**
+   - Open the Terminal and run:
+     ```bash
+     xcode-select --install
+     ```
+2. **Verify Installation:**
+   - After installation, check the version with:
+     ```bash
+     git --version
+     ```
+
+---
+
+Following these steps will install Git on Windows, Linux, and Mac OS systems.
 ### 3. **Raising Issues on GitHub**
 To raise an issue using the GitHub interface:
 1. Navigate to the repository.
