@@ -3,6 +3,9 @@ Here’s an overview and code examples for performing various tasks in Git and G
 ### 1. **Git - Basic Setup**
 Before anything, you should configure your Git username and email.
 
+installation
+https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+
 ```bash
 # Set up Git
 git config --global user.name "Your Name"
