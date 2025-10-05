@@ -25,8 +25,6 @@ French :
 
 **Envoyez votre CV à : cto@wims.io
 
-Souhaitez-vous que je reformule la traduction pour qu’elle paraisse plus naturelle et professionnelle (par exemple pour une affiche ou une publication officielle) ?
-
 ## 🧭 Table of Contents
 
 1. [🎯 Introduction](#1-introduction)
