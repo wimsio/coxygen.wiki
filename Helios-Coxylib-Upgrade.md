@@ -53,7 +53,7 @@ This initiative integrates **functional programming, property-based testing, and
 
 ## 2️⃣ 🚀 Project Objectives
 
-* Train & mentor 50 developers in **Web3 full-stack Cardano** development.
+* Train & mentor 20 developers in **Web3 full-stack Cardano** development.
 * Build **50 decentralized mini-projects** featuring minting, DeFi, DAOs, and GraphQL explorers.
 * Promote **Coxylib + Helios** ecosystem adoption.
 * Embed **provability and correctness-by-construction** through testing and logic contracts.
