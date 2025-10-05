@@ -8,8 +8,24 @@
 * Duration : 4 months 
 * Remuneration rate : 15 ADA / hour @ 20 hours / month
 * Requirements Skills: 
-_> EBU Plutus Haskell, Coxygen Gloobal Onchain Haskell Plutus,  Vanilla Javascript,  php,  html,  css,  mysql,  Helios DSL Cardano,  AI,  Cybersecurity basics,  State Management,  EUTXO, Coxylib JS,  Jimba JS,  etc_
+> EBU Plutus Haskell, Coxygen Gloobal Onchain Haskell Plutus,  Vanilla Javascript,  php,  html,  css,  mysql,  Helios DSL Cardano,  AI,  Cybersecurity basics,  State Management,  EUTXO, Coxylib JS,  Jimba JS,  etc_
 * Email cv to cto@wims.io
+
+French :
+
+### Offres d’emploi – Recrutement
+
+**Postes étudiants disponibles :** 20
+**Durée :** 4 mois
+**Taux de rémunération :** 15 ADA / heure pour 20 heures / mois
+
+**Compétences requises :**
+
+> EBU Plutus Haskell, Coxygen Global Onchain Haskell Plutus, Vanilla JavaScript, PHP, HTML, CSS, MySQL, Helios DSL Cardano, IA, notions de cybersécurité, gestion d’état, EUTXO, Coxylib JS, Jimba JS, etc.
+
+**Envoyez votre CV à : cto@wims.io
+
+Souhaitez-vous que je reformule la traduction pour qu’elle paraisse plus naturelle et professionnelle (par exemple pour une affiche ou une publication officielle) ?
 
 ## 🧭 Table of Contents
 
