@@ -2,6 +2,15 @@
 
 ### *(Vanilla JavaScript Edition — Web3 Full-Stack on Cardano)*
 
+### Jobs - hiring
+
+* Student Jobs available : 20
+* Duration : 4 months 
+* Remuneration rate : 15 ADA / hour @ 20 hours / month
+* Requirements Skills: 
+_> EBU Plutus Haskell, Coxygen Gloobal Onchain Haskell Plutus,  Vanilla Javascript,  php,  html,  css,  mysql,  Helios DSL Cardano,  AI,  Cybersecurity basics,  State Management,  EUTXO, Coxylib JS,  Jimba JS,  etc_
+* Email cv to cto@wims.io
+
 ## 🧭 Table of Contents
 
 1. [🎯 Introduction](#1-introduction)
