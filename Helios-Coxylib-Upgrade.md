@@ -6,6 +6,8 @@
 
 [Application Form](https://docs.google.com/forms/d/e/1FAIpQLSfKSQCulhab0hgj1QelcRvoIDWPx8tLrYIX9T-uZ2shw5E6nw/viewform?usp=header)
 
+[Coxylib Library](https://coxylib.xyz/)
+
 * Student Jobs available : 20
 * Duration : 4 months 
 * Remuneration rate : 15 ADA / hour @ 20 hours / month
